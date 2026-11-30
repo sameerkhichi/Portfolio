@@ -24,6 +24,7 @@ export const HIDDEN_REPOS: string[] = [
   'sameerkhichi',
   'AntiCELDocs',
   'leetcode-library',
+  'BLEScraper',
 ];
 
 export const FALLBACK_PROFILE: ProfileData = {

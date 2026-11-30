@@ -20,6 +20,7 @@ const HIDDEN_REPOS = new Set([
   'sameerkhichi',
   'anticeldocs',
   'leetcode-library',
+  'blescraper',
 ]);
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
