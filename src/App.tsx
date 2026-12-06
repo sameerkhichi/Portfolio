@@ -213,8 +213,7 @@ export function App() {
     nanotechAudio.playZoomTransition('out');
     setSelectedNodeId(null);
     setViewMode('NETWORK');
-    fitNetwork(nodes, viewport);
-  }, [fitNetwork, nodes, viewport]);
+  }, []);
 
   const handleToggleMute = useCallback(() => {
     triggerHaptic('light');
