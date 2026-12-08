@@ -219,14 +219,19 @@ export function NeuralNetworkView({
                 transform: `translate3d(${pos.x}px, ${pos.y}px, 0) translate(-50%, -${
                   diameter * 0.5
                 }px) scale(${isRevealed ? scaleFactor : scaleFactor * 0.35})`,
+                transformOrigin: `50% ${diameter * 0.5}px`,
                 opacity: showInteractiveGraph ? (isRevealed ? 1 : 0) : 0,
-                pointerEvents: showInteractiveGraph && isRevealed ? 'auto' : 'none',
+                pointerEvents: 'none',
               }}
             >
               <button
                 type="button"
                 className="project-node-btn"
-                style={{ width: diameter, height: diameter }}
+                style={{
+                  width: diameter,
+                  height: diameter,
+                  pointerEvents: showInteractiveGraph && isRevealed ? 'auto' : 'none',
+                }}
                 onMouseEnter={() => {
                   setHoveredNodeId(node.project.id);
                   nanotechAudio.playNodeHover();
